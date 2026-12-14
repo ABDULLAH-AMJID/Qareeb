@@ -1,0 +1,22 @@
+# Build outputs
+target/
+.gradle/
+build/
+*.apk
+*.aab
+*.msix
+*.exe
+*.pdb
+
+# ...but keep the curated alpha artifacts for test installs
+!artifacts/*.apk
+!artifacts/*.exe
+
+# Local toolchain / IDE
+.idea/
+.vscode/
+local.properties
+
+# OS noise
+.DS_Store
+Thumbs.db
