@@ -1,0 +1,9 @@
+[package]
+name = "qareeb-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Platform-neutral safety and streaming primitives for Qareeb local file transfer"
+
+[lib]
+crate-type = ["rlib", "staticlib", "cdylib"]
